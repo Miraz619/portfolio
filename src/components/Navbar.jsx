@@ -1,0 +1,78 @@
+function Navbar() {
+  const navLinks = [
+    { name: "Home", link: "#home" },
+    { name: "About", link: "#about" },
+    { name: "Skills", link: "#skills" },
+    { name: "Education", link: "#education" },
+    { name: "Projects", link: "#projects" },
+    { name: "Contact", link: "#contact" },
+  ];
+
+  return (
+    <div className="navbar sticky top-0 z-50 bg-base-100 px-4 shadow-sm md:px-8">
+      {/* Left side */}
+      <div className="navbar-start">
+        {/* Mobile menu */}
+        <div className="dropdown">
+          <div tabIndex={0} role="button" className="btn btn-ghost lg:hidden">
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              className="h-5 w-5"
+              fill="none"
+              viewBox="0 0 24 24"
+              stroke="currentColor"
+            >
+              <path
+                strokeLinecap="round"
+                strokeLinejoin="round"
+                strokeWidth="2"
+                d="M4 6h16M4 12h8m-8 6h16"
+              />
+            </svg>
+          </div>
+
+          <ul
+            tabIndex={0}
+            className="menu menu-sm dropdown-content z-[60] mt-3 w-52 rounded-box bg-base-100 p-2 shadow"
+          >
+            {navLinks.map((item) => (
+              <li key={item.name}>
+                <a href={item.link}>{item.name}</a>
+              </li>
+            ))}
+          </ul>
+        </div>
+
+        {/* Logo */}
+        <a href="#home" className="btn btn-ghost text-xl font-bold">
+          Miraz Hossain<span className="text-primary">.</span>
+        </a>
+      </div>
+
+      {/* Desktop menu */}
+      <div className="navbar-center hidden lg:flex">
+        <ul className="menu menu-horizontal px-1 font-medium">
+          {navLinks.map((item) => (
+            <li key={item.name}>
+              <a href={item.link}>{item.name}</a>
+            </li>
+          ))}
+        </ul>
+      </div>
+
+      {/* Right side */}
+      <div className="navbar-end gap-8">
+         <input
+    type="checkbox"
+    value="synthwave"
+    className="toggle theme-controller"
+  />
+        <a href="#contact" className="btn btn-primary btn-sm sm:btn-md">
+          Hire Me
+        </a>
+      </div>
+    </div>
+  );
+}
+
+export default Navbar;
