@@ -1,4 +1,3 @@
-
 function About() {
   return (
     <section id="about" className="py-16 md:py-24">
@@ -13,10 +12,10 @@ function About() {
 
           <p className="mt-5 leading-7 text-base-content/70">
             I am Miraz Hossain, a passionate Full Stack Developer who enjoys
-            building clean, responsive, and user-friendly web applications.
-            I am currently learning and improving my skills in React,
-            JavaScript, Node.js, Express.js, PostgreSQL, Prisma, Tailwind CSS,
-            and modern web development tools.
+            building clean, responsive, and user-friendly web applications. I am
+            currently learning and improving my skills in React, JavaScript,
+            Node.js, Express.js, PostgreSQL, Prisma, Tailwind CSS, and modern
+            web development tools.
           </p>
 
           <p className="mt-4 leading-7 text-base-content/70">
@@ -42,7 +41,7 @@ function About() {
             <div className="card-body">
               <h3 className="card-title text-primary">What I Enjoy</h3>
               <p>
-                Learning new technologies, solving problems, and improving UI.
+                Learning new technologies, solving problems.
               </p>
             </div>
           </div>
@@ -51,8 +50,8 @@ function About() {
             <div className="card-body">
               <h3 className="card-title text-primary">Outside Programming</h3>
               <p>
-                I enjoy learning new things, exploring technology, and working
-                on projects that help me grow as a developer.
+                Outside programming, I enjoy playing and watching cricket,
+                following football, and reading books in my free time.
               </p>
             </div>
           </div>
