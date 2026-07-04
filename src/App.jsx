@@ -1,4 +1,6 @@
 import About from "./components/About";
+import Contact from "./components/Contact";
+import Education from "./components/Education";
 import Hero from "./components/Hero";
 import Navbar from "./components/Navbar";
 import Skills from "./components/Skill";
@@ -17,17 +19,13 @@ function App() {
 
         <Skills></Skills>
 
-          <section id="education" className="py-16 md:py-20">
-            <h2 className="text-3xl font-bold">Education</h2>
-          </section>
+          <Education></Education>
 
           <section id="projects" className="py-16 md:py-20">
             <h2 className="text-3xl font-bold">Projects</h2>
           </section>
 
-          <section id="contact" className="py-16 md:py-20">
-            <h2 className="text-3xl font-bold">Contact</h2>
-          </section>
+          <Contact></Contact>
         </main>
       </div>
     </div>
