@@ -15,7 +15,7 @@ function Projects() {
    {
 name: "GearUp",
 type: "Full-Stack Sports Gear Rental Platform",
-image: "/public/projects/gear.PNG",
+image: "/projects/gear.PNG",
 
 description:
 "A full-stack sports gear rental platform where customers can discover and rent equipment, providers can manage their gear listings, and admins can oversee platform operations.",
