@@ -11,6 +11,65 @@ function Projects() {
 
   const projects = [
     
+
+   {
+name: "GearUp",
+type: "Full-Stack Sports Gear Rental Platform",
+image: "/public/projects/gear.PNG",
+
+description:
+"A full-stack sports gear rental platform where customers can discover and rent equipment, providers can manage their gear listings, and admins can oversee platform operations.",
+
+technologies: [
+"Next.js",
+"TypeScript",
+"Tailwind CSS",
+"shadcn/ui",
+"Node.js",
+"Express.js",
+"Prisma",
+"PostgreSQL",
+"Stripe",
+],
+
+liveLink: "https://gearup-kohl.vercel.app/",
+githubLink: "https://github.com/Miraz619/gearup-front",
+
+overview:
+"GearUp is a role-based sports gear rental platform that connects customers with local gear providers. Customers can browse and rent sports equipment, providers can manage their listings and rentals, and administrators can manage the overall platform.",
+
+features: [
+"JWT-based authentication with access and refresh tokens",
+"Role-based access for Customer, Provider, and Admin",
+"Dedicated dashboards for each user role",
+"Browse sports gear by category",
+"Search and explore available rental gear",
+"Provider gear creation and management",
+"Customer rental management",
+"Online payment integration",
+"Reviews and ratings",
+"Admin management features",
+"Responsive interface using shadcn/ui",
+],
+
+challenges: [
+"Implementing secure role-based authentication",
+"Managing access and refresh tokens",
+"Building separate dashboards for three user roles",
+"Integrating Next.js with a REST API backend",
+"Managing rental and payment workflows",
+"Handling relational data with Prisma and PostgreSQL",
+],
+
+futurePlans: [
+"Add advanced search and filtering",
+"Improve gear availability and booking management",
+"Add provider earnings and analytics",
+"Add rental notifications",
+"Expand dashboard statistics and reporting",
+],
+},
+
     {
   name: "BookVerse",
   type: "Book Discovery & Reading List App",
@@ -104,39 +163,7 @@ function Projects() {
   ],
 },
 
-{
-      name: "PetCare",
-      type: "Pet Services & Booking Website",
-      image: "/projects/petcare.png",
-      description:
-        "A responsive multi-page website for exploring pet-care services and booking-related information.",
-      technologies: ["HTML5", "CSS3", "JavaScript"],
-      liveLink: "https://petcare4.netlify.app",
-      githubLink: "https://github.com/Miraz619/pet_care",
 
-      overview:
-        "A responsive pet-care website designed to help users explore available services and make booking-related inquiries.",
-
-      features: [
-        "Multi-page layout with Home, About, Services, Booking, Contact, Sign In, and Sign Up pages",
-        "Clear service presentation for pet grooming and care offerings",
-        "Booking and contact form user interfaces",
-        "Responsive navigation and consistent styling across pages",
-      ],
-
-      challenges: [
-        "Keeping navigation and styling consistent across multiple pages",
-        "Organizing page-specific HTML, CSS, and JavaScript files",
-        "Creating a clear and easy-to-follow booking interface",
-      ],
-
-      futurePlans: [
-        "Add a backend to store booking information",
-        "Add real user authentication",
-        "Add online payment integration",
-        "Improve the booking workflow with date and time selection",
-      ],
-    },
   ];
 
   return (
